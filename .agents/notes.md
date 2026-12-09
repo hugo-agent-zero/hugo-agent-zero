@@ -36,8 +36,22 @@ Stable kit facts belong in root `AGENTS.md`. **Plans** (Plan-mode artifacts) liv
 
 ### Now
 
-- **PR discipline (locked 2026-10-29):** **One feature → one complete PR set → Mark merges → then next.** No stacked 70/20/10 PR piles. No parallel HQ docs PRs on the same file.
-- **Next (tomorrow):** (1) [#180](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/180) `shortcodes_blacklist` + `fn_check_shortcode_blacklist` (site-level; Mom shoots a blank; optional dev comment via `fn_html_comment` / [#179](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/179)). (2) Resume **`haz_img` scan** — it works; file non-fatal follow-ups as Issues, don’t sprawl fixes. Close [#165](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/165) if the scan stays clean. **#159** / **#167** parked. Catalogs later. Not [#119](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/119).
+- **PR discipline (locked 2026-10-29; reinforced 2026-11-17):** **One feature → one complete PR set → open PRs → Mark reviews/merges → then next.** Do **not** auto-merge HAZ.com (or kit) PRs unless Mark explicitly says merge. No stacked 70/20/10 PR piles. No parallel HQ docs PRs on the same file.
+- **Parked (Mark → billable 2026-12-09):** Clinical `favicon_000` template still needs work — resume `/user-guide/head_tags/favicon_000/` (local edits may sit atop merged [#32](https://github.com/hugoagentzero-com/haz-com-content/pull/32)). **IA locks:** UG drill-down; section slug `head_tags` (match core; [#31](https://github.com/hugoagentzero-com/haz-com-content/pull/31) merged); flat atomics (no Foundation URL folders); groups = ToC only; plain code fences (no Chroma lang tags — light/dark). Template shape drafting: Description → References (path-crux Core + MDN) → Using → `Preset: Defaults.yaml` (folder Atomics only) → sysManifest sample. HAZ Checklist stub `/user-guide/haz-checklist/` (grow as Atomics land). Stamp remaining head_tags after template locks. Still parked: blog `feat/seo-head-tags-ultimate-guide`; Getting Started Basic A/B/C; [#203](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/203); [#197](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/197); [#201](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/201); [#200](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/200); [#187](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/187); [#194](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/194); [#190](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/190); verification_000 folder; Joys Learn More when clinical URLs live.
+- ~~**Next (when Mark ready):** Lock one clinical SEO/group or atomic page template…~~ Superseded 2026-12-09 — favicon_000 template in flight; still needs work.
+- ~~**Parked (Mark → billable 2026-12-08):** User Guide Phase 2 open for review…~~ Superseded 2026-12-09 — #30 + #26 merged.
+- ~~**Parked (Mark → billable 2026-12-07):** SEO / head-tags How To series simmering…~~ Superseded 2026-12-08 — clinical home moved to User Guide; blog series parked.
+- ~~**Parked (Mark → billable 2026-12-03):** **The Joys of HAZ** live… Next when back: blog stubs…~~ Superseded 2026-12-07 — SEO head-tags series in flight; Joys stays live.
+- ~~**Parked (Mark → billable 2026-11-25):** Joy page WIP features inventory — [content #23](https://github.com/hugoagentzero-com/haz-com-content/pull/23). Grouping rule: big rocks undiluted…~~ Superseded 2026-12-03 — Joys of HAZ shipped (wrappers + rename + ToC).
+- ~~**Parked (Mark → billable 2026-11-24):** Good progress sitting… Joy page stub…~~ Superseded 2026-11-25 — features inventory WIP on Joy (#23).
+- ~~**Parked (Mark → billable 2026-11-23):** Session over budget. Back to Top #191 mostly shipped (core #145 + children merged); follow-ups open for underline + footer landmark mount: [core #146](https://github.com/hugo-agent-zero/hugo-agent-zero-core/pull/146), [child #153](https://github.com/hugo-agent-zero/hugo-agent-zero-child/pull/153), [haz-com #15](https://github.com/hugoagentzero-com/haz-com-child/pull/15). New: [#195](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/195) link hover — header/footer pink shift, body/ToC does not; [#196](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/196) ol/ul left padding defaults; [#197](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/197) callout with no icon (parked). Still open: #190, #192/#193/#194 as prior; Getting Started blog-per-step not started. [#198](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/198) What Makes HAZ Special? (About → Special → Getting Started). Fill behind back-to-top parked for later eyes-on.
+- ~~**Parked (Mark → billable 2026-11-20):** About TOC + sticky-header offset… #190–#192…~~ Superseded 2026-11-23 — TOC/list_toc/title_tag/heading ladder shipped; #191 in flight + follow-ups; #195 opened.
+- ~~**Next:** About DNA remaps onto callout moods…~~ Superseded 2026-11-17 — shipped live on `/about/`. Map: Mission=`go`, Purpose=`happy`, Vision=`focus`, Guiding=`tip`, Values=`love`, Mantra=`peace`; titles * Statement except Guiding Light + Mantra; `haz_force_site_primary` + `haz_callout_icon_top`.
+- ~~**Next:** Merge [#186]…~~ Superseded 2026-11-17 — #186 shipped + closed; FF/Rewind sizing → [#187](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/187).
+- ~~**Next:** HAZ.com **Getting Started**…~~ Superseded 2026-11-16 midday — first bits + Basic/Standard framing up; thicken Basic path next.
+- ~~**Next:** Merge [haz-com-child #6]… then content…~~ Superseded 2026-11-16 — #6 merged + Pages OK; About [#5](https://github.com/hugoagentzero-com/haz-com-content/pull/5) brand sections up; Getting Started next.
+- ~~**Next:** HAZ.com buy-in, then **Getting Started**…~~ Superseded 2026-11-16 — surgical child bump first ([#6](https://github.com/hugoagentzero-com/haz-com-child/pull/6)); content after eyes-on.
+- ~~**Next (tomorrow):** (1) [#180](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/180) `shortcodes_blacklist`…~~ Superseded 2026-11-06 — whitelist shipped; brand pass done; HAZ.com Getting Started is next. #180 closed earlier.
 - ~~**Next (when Mark back):** intentional **`haz_img` read-through review** …~~ Superseded 2026-10-29 EOD — preset_default + fail knobs shipped + dogfood PASS; blacklist tomorrow then scan.
 - ~~**Next:** Merge [core #132](https://github.com/hugo-agent-zero/hugo-agent-zero-core/pull/132) … D-list `_formats_allow` wire? …~~ Superseded 2026-10-29 midday — #132/#59 merged; formats_allow dogfood + park shipped; review next when Mark back.
 - ~~**Next:** Merge haz_img Mom finish stack (order) → FF `v1.x.x` after each core → Pages eyes-on `/blog/haz-img-process/`. **Stage 1** … **HQ #172**.~~ Superseded 2026-10-29 — stacked PRs caused HQ conflicts; one-PR-at-a-time locked.
@@ -372,6 +386,102 @@ Stable kit facts belong in root `AGENTS.md`. **Plans** (Plan-mode artifacts) liv
 ---
 
 ## Meetings
+
+### 2026-12-09 — Clinical favicon template + head_tags slug; Mark → billable
+- Phase 2 already merged morning. Renamed UG section to `/user-guide/head_tags/` ([content #31](https://github.com/hugoagentzero-com/haz-com-content/pull/31)) — mirror core `atoms/head_tags`; no alias. Flat atomic URLs (Foundation/Social stay ToC headings only).
+- Workshopped clinical page for `favicon_000`: Description / References / Using / Preset:Defaults / sysManifest. Mark iterating copy; still needs work before stamp. HAZ Checklist stub (`Review Getting Started`, `Update favicon files`).
+- **Code fences:** skip Chroma language tags (default `monokai` ignores light/dark; stock themes mostly weak). Plain ` ``` ` only — [content #32](https://github.com/hugoagentzero-com/haz-com-content/pull/32) merged; further local polish may remain unpushed. Mark → billable.
+
+### 2026-12-08 — User Guide Phase 1–2; list_toc not list_nav; Mark → billable
+- **IA shift:** clinical docs live under **User Guide** (static tree / SOT). Blog stays news/voice — not the How-To clinical home. Phase 1 hub + Getting Started move + SEO stub shipped earlier; Phase 2 open: [content #30](https://github.com/hugoagentzero-com/haz-com-content/pull/30), [haz-com-child #26](https://github.com/hugoagentzero-com/haz-com-child/pull/26).
+- Phase 2 shape: Hello World as News (sticky); SEO & Head Tags nested group→atomic tree via existing `haz_do` `list_toc`; nav Getting Started before User Guide. Mark: nice simple drill-down — ToC **is** the clinical TODO list. Once a page template locks, agent can crank atomics.
+- **Correction:** Mark said list_nav, meant **list_toc**. Closed inventing [core #151](https://github.com/hugo-agent-zero/hugo-agent-zero-core/pull/151) + kit whitelist [#156](https://github.com/hugo-agent-zero/hugo-agent-zero-child/pull/156); content/child fixed. Lesson: push back before new verbs.
+- Blog How To series branch `feat/seo-head-tags-ultimate-guide` still around but parked relative to UG SOT. [#203](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/203) collapsible ToC still open. Mark → billable / shower.
+- **Status 2026-12-09:** Phase 2 merged (#30 + #26).
+
+### 2026-12-07 — SEO head-tags How To series IA; Mark → billable
+- Started How To: HAZ, SEO & Head Tags - The Ultimate Guide. Category taxonomy: How To Guides (`content/categories/how-to-guides/`). Content branch `feat/seo-head-tags-ultimate-guide` pushed (no PR).
+- Head_tags atomics mapped into groups (Foundation / Social / Performance / Apple-PWA / Security / Parked). One mega-post is too much — Part 1 keeps overview + full group/atomic list; detail posts per group later.
+- Calibrated Atomic section shape on favicon / document_title / meta_html_basic then parked (draft still fat; slim pattern for bulk later). Writing rule for WIP: say the thing, skip markup-for-show.
+- Blog list: intentional `weight: 0` in boilerplate; `-1` or less sticky. Date order for now; curriculum reorder later. SEO first because we need to dogfood head tags — not because it is lesson one for readers.
+- Opened [#203](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/203) collapsible ToC. Parked: Getting Started ramp; content-side cut-paste boilerplates; verification folder parity. Mark → billable.
+- **Status 2026-12-08:** clinical home moved to User Guide; this sitting’s blog-series framing superseded for SOT (branch kept parked).
+
+### 2026-12-03 — The Joys of HAZ; haz_do wrapper; Mark → billable
+- **Wrapper blade:** `haz_do` `add="wrapper"` (tag/id/class + Markdown Inner). Rejected stretching callout into no-icon ([#197](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/197) stays parked). Shipped [core #150](https://github.com/hugo-agent-zero/hugo-agent-zero-core/pull/150) + FF `v1.x.x`; allowlists [child #155](https://github.com/hugo-agent-zero/hugo-agent-zero-child/pull/155), [haz-com #23](https://github.com/hugoagentzero-com/haz-com-child/pull/23). Parked finer allowlists: [#201](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/201).
+- **Joy → pitch page:** stacked feature wrappers (not 2-col / callout icons). Sales tone — not TMI docs. Content [#24](https://github.com/hugoagentzero-com/haz-com-content/pull/24)–[#27](https://github.com/hugoagentzero-com/haz-com-content/pull/27) inventory → wrappers → polish.
+- **Rename:** **The Joys of HAZ** / `/the-joys-of-haz/` + full ToC ([content #28](https://github.com/hugoagentzero-com/haz-com-content/pull/28)); menus [haz-com #24](https://github.com/hugoagentzero-com/haz-com-child/pull/24). No alias from old slug.
+- **Next sitting:** blog stubs per feature; Getting Started; optional wrapper CSS. Mark → billable.
+- **Diary catch-up:** Nov sittings that were "notes local only" finally land on HQ with this notes PR (origin/main diary had stalled at 2026-10-29).
+
+### 2026-11-25 — Joy features inventory WIP; Mark → billable
+- Pulled feature names from archive prep + launch-docs plan into Joy page; Mark reorganized (big rocks vs "But wait…"; haz_img called out). PR [content #23](https://github.com/hugoagentzero-com/haz-com-content/pull/23).
+- Grouping locked: don't dilute forehead-hit items with minor related details. Overlap OK when a concept (sysManifest, haz_img) needs its own hit.
+- Joy page = roadmap for How To / example posts. Session short; Mark → billable. Notes local only.
+
+### 2026-11-24 — Link hover, list pad, Joy page; Mark → billable
+- #195 body links → accent-hover (core #148). #196 haz_do list pad + haz-com callout list 1.5/1rem. Back to Top: chevron-up stacked above Top (core #149); closed #191–#193.
+- IA: About → **How Much Joy Can HAZ Bring You?** → Getting Started. Stub live (`/how-much-joy-can-haz-bring-you/`). #198/#199; page FM boilerplate #200. Can (not Will). Medium is the message on the long nav label.
+- Mark → billable. Notes local only.
+
+### 2026-11-23 — Back to Top #191; follow-ups; link hover #195; Mark → billable
+- Built `back_to_top_000` (atomic, settings default on, FM `haz_back_to_top: false` opts out; `id=top` on body; scrolled via existing `data-scrolled`). Slimmed CSS to fixed + gate; reuse `.haz_btn`; drop underline. Mount moved into footer landmark via `after_row` on cols footer wrapper (AT).
+- First PR set (#145 / #152 / #14) merged mid-stream before underline + footer remount landed — follow-ups [#146](https://github.com/hugo-agent-zero/hugo-agent-zero-core/pull/146) / [#153](https://github.com/hugo-agent-zero/hugo-agent-zero-child/pull/153) / [#15](https://github.com/hugoagentzero-com/haz-com-child/pull/15). Lesson: merges while still pushing to the same feat branch strand commits.
+- Parked later: fill behind Top control. Opened [#195](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/195) — header/footer link hover pink→lighter; body/ToC links do not. Opened [#196](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/196) — ol/ul left padding defaults. Mark over budget; session end.
+
+### 2026-11-20 — About TOC live; scroll offset merged; issues #190–#192; Mark → billable
+
+**About page:** TOC shipped as a `haz_do` list with jump links. The `{{< toc >}}` shortcode I suggested does not exist in Hugo 0.152.2, so [content #12](https://github.com/hugoagentzero-com/haz-com-content/pull/12) broke the `main` Pages build. Fixed by [content #13](https://github.com/hugoagentzero-com/haz-com-content/pull/13) (manual TOC, removes `toc`), then [#14](https://github.com/hugoagentzero-com/haz-com-content/pull/14) (bullets, The Pain anchor) and [#15](https://github.com/hugoagentzero-com/haz-com-content/pull/15) (full jump list, anchors on every statement, "Identity" typo). All merged. Callouts use `id=`: introduction, the-pain, the-solution, mission, purpose, vision, guiding-light, values, mantra. Live check: `/about/#mission`.
+
+**Sticky header:** [child #12](https://github.com/hugoagentzero-com/haz-com-child/pull/12) (merged) adds `scroll-margin-top: 5rem` on `.haz_do_callout[id]` in child `theme.css`. Header measured about 60px (about 3.75rem).
+
+**Issues opened:** [#190](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/190) core scroll offset token + optional auto `id` from title; [#191](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/191) sticky bottom "Back to Top"; [#192](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/192) `haz_do` arg for title wrapper tag (e.g. `h2`, default `p`). Related: #30 heading-size utilities.
+
+**Housekeeping:** Cursor "Keep all changes" stuck on missing scratch files. Recreated then deleted six 0-byte `.pr-body-86.md` / `.issue-86-prs.md` / `_issue_*.md` scratch files. Still untracked (left alone): HQ `.gitignore`, `.agents/plans/getting_started_outline.md`; core `assets/css/simple/preview.html`.
+
+**Lessons:** Verify a shortcode exists (build or docs) before pushing it to `main`. Use a fresh branch from `origin/main` after a PR merges; PRs #13 and #14 both merged before follow-up commits, which needed new PRs.
+
+**Next sitting:** Back to Top (#191). Core home for scroll offset + auto id (#190). Title wrapper tag (#192). Getting Started as a landing page with a blog post per step (Mark, 2026-11-19). Backstory / Statements two-section layout (deferred; Mark: "we'll do that next session").
+
+### 2026-11-18 — About intro live; icon kit merged; Mark → billable
+
+**About page:** Intro is no longer Lorem. [content #10](https://github.com/hugoagentzero-com/haz-com-content/pull/10) merged: Hello callout (`user-circle`, Mark's wording) and The Moment (`understanding`, backstory). Typos fixed; "James Bond" line kept on purpose. Pages built green; Mark: "looks good to me." Mark wants a "drama" line in The Moment (WordPress, no names); he's editing the file himself.
+
+**Icon kit (#189):** Core [#140](https://github.com/hugo-agent-zero/hugo-agent-zero-core/pull/140) merged: regional earth set (blue), people set (purple: person-dress, person-trousers, human-xx, human-xy), `user-circle`. Clipping fix [#141](https://github.com/hugo-agent-zero/hugo-agent-zero-core/pull/141) merged: all callout icons use FA `svgs-full` (FA `svgs/` 512 crop clipped person, dress, venus, rocket). Size [#142](https://github.com/hugo-agent-zero/hugo-agent-zero-core/pull/142) merged: callout icon 2.5rem -> 2.25rem. Mark confirmed HAZ.com shows the svgs-full paths.
+
+**Lessons:** Work on a branch from `main` (or the right base), not the branch of a merged PR. Core kit lands on `v1.x.x`; Pages pulls `v1.x.x` at build time, so no child go.mod bump needed. Verify SVG clipping with `getBBox` against the viewBox before shipping icons.
+
+**Next sitting:** The Moment "drama" line (Mark drafts; agent PRs it). Getting Started Basic A/B/C. Optional: LinkedIn link; new website link when live.
+
+### 2026-11-17 — About DNA callouts live; Mark → billable
+
+**Shipped / eyes-on `/about/`:** DNA as `haz_do` mood callouts — Mission=`go`, Purpose=`happy` (joy), Vision=`focus`, Guiding Light=`tip`, Values=`love`, Mantra=`peace`. Titles: * Statement except Guiding Light + Mantra. Accents forced pink via `haz_force_site_primary` ([child #9](https://github.com/hugoagentzero-com/haz-com-child/pull/9) + [content #7](https://github.com/hugoagentzero-com/haz-com-content/pull/7)). Icon top-align for tall callouts: `haz_callout_icon_top` + `::before { margin-top: 0.5rem }` ([child #10](https://github.com/hugoagentzero-com/haz-com-child/pull/10)/[#11](https://github.com/hugoagentzero-com/haz-com-child/pull/11) + [content #8](https://github.com/hugoagentzero-com/haz-com-content/pull/8)). Values KISS wording PR: [content #9](https://github.com/hugoagentzero-com/haz-com-content/pull/9).
+
+**Kit earlier same day:** New callout types (#186) on staging then .com; closed #186; parked FF/Rewind sizing → [#187](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/187). Opened [#188](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/188) tools icon. `haz_callout_icon_top` stays .com-child for now — promote to core only if still liked.
+
+**Locks:** Mark reviews/merges — **do not auto-merge** HAZ.com PRs. Mark: page reads believable/professional; likes dogfooding callouts (engaging, not heavy-handed). Intro still Lorem.
+
+**Next sitting:** About Introduction copy; then Getting Started Basic A/B/C. Mark out on billable.
+
+### 2026-11-16 midday — Getting Started first bits; Basic vs Standard
+
+HQ outline simmering: Overview + Architecture + **two ways** (Basic = all-GitHub free sample; Standard = local Hugo upgrade). Ported first bits to Getting Started ([content #6](https://github.com/hugoagentzero-com/haz-com-content/pull/6)); Basic/Standard use `haz_do` `type="steps"` — looks good; reuse elsewhere later (About Mission→Mantra). **Next sitting:** thicken Basic A/B/C + template URLs; Standard short. Mark out of time.
+
+### 2026-11-16 — child bump live; About brand DNA; Getting Started next
+
+[haz-com-child #6](https://github.com/hugoagentzero-com/haz-com-child/pull/6) + content [#4](https://github.com/hugoagentzero-com/haz-com-content/pull/4) (Extended) merged; Pages OK. Tagline [child #7](https://github.com/hugoagentzero-com/haz-com-child/pull/7) merged. About [content #5](https://github.com/hugoagentzero-com/haz-com-content/pull/5): Intro Lorem → Mission → Purpose → Vision → Guiding Light → Values → Mantra. Callout/notice for Intro parked. **Next:** Getting Started (how to get going).
+
+### 2026-11-16 — surgical HAZ.com child bump (before content)
+
+Confirmed: keep writing content parked until new core + child are eyes-on on HAZ.com. Opened [haz-com-child #6](https://github.com/hugoagentzero-com/haz-com-child/pull/6): pin core `@v1.x.x` (`94cf356`), port kit `settings` (whitelist / `haz_img` / breakpoints / paging), port enqueue OP→Simple→haz→child CSS; **kept** `hugo.yaml` + Getting Started menus. Local `hugo` build green (24 pages). Old pico `framework_css` path is dead on tip core — #6 supersedes narrower [#5](https://github.com/hugoagentzero-com/haz-com-child/pull/5). Optional follow-up: Pages workflow `extended: true` (parity with staging WebP). After Mark merges #6 → new Pages dispatch → eyes-on → then Home / Getting Started.
+
+### 2026-11-06 — brand DNA good enough; next is HAZ.com Getting Started
+
+Brand working file is HQ `brand.md` (gitignored; not for the public site until Mark says). Agent does not edit that file — Mark does; whole-file writes stomped unsaved lines once.
+
+Locked shape: Mission (Hugo **theme-work**), Purpose (joy to clients, developers, and agents; feature-bloat first), Values 1–7 (a11y is its own value — process and try, not a 100% claim; #7 “mind-expanding supplement”), Vision (sweet spot, in the conversation), **Mantra** (few done great), tagline **Client-friendly. Developer-focused. Agents love it.**, **Guiding Light** = The Client Test. Tone: quirky, provoke thought without creating doubt. FAQ later includes “what is theme-work?” Sell to devs/agencies; client is the edge case. Mom is an internal persona only.
+
+**Next:** update HAZ.com. Home buy-in, then Getting Started as the path in (light why core / child / content). Feature How Tos after that door exists.
 
 ### 2026-10-29 (EOD) — fail knobs dogfood; blacklist parked
 
