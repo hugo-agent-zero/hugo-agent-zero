@@ -392,7 +392,7 @@ Stable kit facts belong in root `AGENTS.md`. **Plans** (Plan-mode artifacts) liv
 ### 2026-12-11 — Clinical favicon template solid; haz_do details; next polish
 - Locked clinical stamp on `favicon_000` ([content #33](https://github.com/hugoagentzero-com/haz-com-content/pull/33)): Description + sample, References, Using (happy path), Preset/sysManifest as `callout type=code`, FAQ exceptions via `haz_do details`. Dogfood shortcodes on purpose.
 - Shipped `haz_do add=details` (`summary=` required) — core [#152](https://github.com/hugo-agent-zero/hugo-agent-zero-core/pull/152) on `v1.x.x`; whitelists [#157](https://github.com/hugo-agent-zero/hugo-agent-zero-child/pull/157) / haz-com [#27](https://github.com/hugoagentzero-com/haz-com-child/pull/27).
-- **Next sitting:** UG body class + grey code-callout; FAQ summary pink vs white; callout icon top-align; **document + light Atomic code review** as we stamp. Mark: good foot forward if the rest follows this shape.
+- **Next sitting:** UG body class + grey code-callout; FAQ summary pink vs white; callout icon top-align; **document + light Atomic code review** as we stamp. Optional later: `## More Examples` / `## Other Examples` when it helps (head_tags stay thin; CMS pages will need more detail). Mark: solid session — new `details` shortcode + clinical template finally locked.
 
 ### 2026-12-09 — Clinical favicon template + head_tags slug; Mark → billable
 - Phase 2 already merged morning. Renamed UG section to `/user-guide/head_tags/` ([content #31](https://github.com/hugoagentzero-com/haz-com-content/pull/31)) — mirror core `atoms/head_tags`; no alias. Flat atomic URLs (Foundation/Social stay ToC headings only).
