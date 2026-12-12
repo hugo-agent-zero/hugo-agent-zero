@@ -37,7 +37,8 @@ Stable kit facts belong in root `AGENTS.md`. **Plans** (Plan-mode artifacts) liv
 ### Now
 
 - **PR discipline (locked 2026-10-29; reinforced 2026-11-17):** **One feature → one complete PR set → open PRs → Mark reviews/merges → then next.** Do **not** auto-merge HAZ.com (or kit) PRs unless Mark explicitly says merge. No stacked 70/20/10 PR piles. No parallel HQ docs PRs on the same file.
-- **Next session (2026-12-11 EOD):** (1) UG route + body class → grey `type=code` callout accent (not flashy). (2) FAQ summary color: pre-footer demo pink vs UG `haz_do details` white — align. (3) Callout icons vertical-center vs top-align (About `haz_callout_icon_top`). (4) **As we document each Atomic, light code review** of that Atomic for drift/cleanup (expect minimal). Then stamp more head_tags from locked `favicon_000` template.
+- **Next session (2026-12-12 EOD):** Mark reviews [content #34](https://github.com/hugoagentzero-com/haz-com-content/pull/34) and [haz-com #28](https://github.com/hugoagentzero-com/haz-com-child/pull/28). Then the skipped nits: (1) UG route + body class → grey `type=code` callout accent. (2) FAQ summary color: pre-footer demo pink vs UG `haz_do details` white. (3) Callout icons vertical-center vs top-align. (4) Light Atomic code review while documenting. `document_title_000` Using still writes `.Title`; quoted form is `".Title"`. FAQ page is WIP. Then stamp more head_tags.
+- ~~**Next session (2026-12-11 EOD):** UG route/body class, FAQ summary color, callout icon align, light Atomic review while stamping.~~ Skipped 2026-12-12; still next.
 - **Template shipped:** [content #33](https://github.com/hugoagentzero-com/haz-com-content/pull/33), [haz-com #27](https://github.com/hugoagentzero-com/haz-com-child/pull/27), [kit #157](https://github.com/hugo-agent-zero/hugo-agent-zero-child/pull/157) merged. Shape: Description → References → Using → Preset → sysManifest → FAQ. Dogfood shortcodes on purpose. HAZ Checklist stub. **IA:** `head_tags` slug; flat atomics; groups = ToC only. Still parked: blog How To branch; Getting Started Basic A/B/C; [#203](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/203); [#197](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/197); [#201](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/201); [#200](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/200); [#187](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/187); [#194](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/194); [#190](https://github.com/hugo-agent-zero/hugo-agent-zero/issues/190); verification_000 folder; Joys Learn More.
 - ~~**Parked (Mark → billable 2026-12-09):** Clinical `favicon_000` template still needs work…~~ Superseded 2026-12-11 — template solid; polish/stamp next.
 - ~~**Next (when Mark ready):** Lock one clinical SEO/group or atomic page template…~~ Superseded 2026-12-09 — favicon_000 template in flight; still needs work.
@@ -388,6 +389,12 @@ Stable kit facts belong in root `AGENTS.md`. **Plans** (Plan-mode artifacts) liv
 ---
 
 ## Meetings
+
+### 2026-12-12 — document_title_000, Essential Functions, FAQ WIP
+- Drafted `document_title_000` from the clinical template. Added **Uses** for author-facing helpers. `enabled_false` children stay in the sysManifest sample and stay off Uses.
+- Added Essential Functions: `fn_get_page_value_from_string` (Hugo page methods; YAML values shown quoted, such as `".Title"`) and `fn_page_title_prefixed`. Checklist gained document title suffix and taxonomy singular labels.
+- Added WIP `/faq/` plus menu item after Blog and before Contact. Editorial notes can land there as questions. Guide stays short; agents can return with options.
+- Open for Mark’s review: [content #34](https://github.com/hugoagentzero-com/haz-com-content/pull/34), [haz-com #28](https://github.com/hugoagentzero-com/haz-com-child/pull/28). Next sitting starts with that review, then the visual nits skipped today.
 
 ### 2026-12-11 — Clinical favicon template solid; haz_do details; next polish
 - Locked clinical stamp on `favicon_000` ([content #33](https://github.com/hugoagentzero-com/haz-com-content/pull/33)): Description + sample, References, Using (happy path), Preset/sysManifest as `callout type=code`, FAQ exceptions via `haz_do details`. Dogfood shortcodes on purpose.
