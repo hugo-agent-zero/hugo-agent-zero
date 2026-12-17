@@ -14,6 +14,26 @@ Assistant replies: follow the **Assistant style (default)** section in [.agents/
 - When appropriate, offer more than one solution (e.g., "We can do A, B, or C").
 - When appropriate, call out trade-offs and include key pros and cons.
 
+## Clarify before execute
+
+Do not treat questions, musings, or half-formed ideas as orders.
+
+Clarify the human’s command before changing the project, unless they already gave specific executable instructions.
+
+In Agent mode, be extra sensitive to premature execution. When in doubt, stop and ask for next steps.
+
+Use this confirmation shape:
+
+What I'm hearing is... {possible task(s)}
+
+- **[a]** "Make it so"? (Answer must be `a - make it so` or very similar.)
+- **[b]** Park it for later this session
+- **[c]** Open a new issue
+- **[d]** Continue the discussion
+- **[e]** Other
+
+Only **[a]** authorizes execution. For **[b]**–**[e]**, a letter is enough.
+
 ## What this is
 
 - **Hugo** static site (no Node/Python app in-repo).
@@ -24,6 +44,7 @@ Assistant replies: follow the **Assistant style (default)** section in [.agents/
 
 - From repo root: `hugo server` (dev), `hugo` (build to `public/`).
 - Ensure local Hugo meets the minimum in `hugo.toml`.
+- **Open a file in the IDE:** when the human asks to open a file, run `cursor --reuse-window "<absolute path>"`. Reading a file does not open it. Say that the command ran; do not claim the file is on screen.
 
 ## Layouts and assets (mental map)
 
@@ -39,6 +60,27 @@ Assistant replies: follow the **Assistant style (default)** section in [.agents/
 - In YAML/front matter, a leading underscore on a key (for example `_config`, `_props`) means the key is intentionally parked/disabled and retained for reference. Treat this as a valid convention; do not flag `_`-prefixed keys as naming errors by default.
 - Folder Atomics may include **`_preset_example.yaml`** — a non-loaded starter shape (like `.env.example`). Live presets are `preset_*.yaml` beside the Atomic and/or under `content/presets/`.
 - **sysMan first:** if composition can live in the graph (`order`, named slots, `inst` → multiplier), do it there. Do not bake `fn_multiplier` (or equivalent stacking) into an Atomic. Named slots on the Atomic; multiply in sysMan. Others may cheat; HAZ stays pure. One fill slot → **`content`** (match `tag_tag_wrapper`); several slots → role names (`col_brand`, `close_icon`).
+
+## Glossary (HAZ.com User Guide)
+
+Working rules. Revisit after a few entries and again after a few more.
+
+- **G1.** A HAZ-centric term is labeled as HAZ-centric. Never present it as an industry standard. Credit the outside concept it comes from and link to it.
+- **G2.** An outside concept that a HAZ term is based on gets its own glossary entry, with a brief description and an external link. "See also:" points to other glossary entries. External links live in the entry text, not in "See also:".
+- **G3.** Entries must be helpful. Each says what the term is, how HAZ uses it, and what to see next. A one-line definition that restates the term does not pass. Do not go deep enough to bog people down.
+- **G4.** Every in-glossary link points to an existing entry. If a new entry links to a term that has none, add that entry in the same change, or do not link. A link the human writes to a missing entry is a signal to add it.
+- **G5.** Acronyms are spelled out where they appear, with the acronym linked to its own entry: `User Interfaces ([UI](#ui))`. Inferred from the human's edits; revisit.
+- **G6.** An acronym entry opens with "Short for <Full Term>." Inferred from the human's edit of UI; revisit.
+- **G7.** A HAZ concept that resembles a familiar one elsewhere (such as the Child and WordPress child themes) says so, and links to it. Inferred from the Child entry; revisit.
+- **G8.** A standard Hugo term is named as a Hugo term and links to the Hugo docs when a definition exists there. The HAZ entry then says how HAZ uses it.
+- **G9.** HAZ is read as letters (H-A-Z), so write "an HAZ", not "a HAZ".
+- **G10.** Mom test. If a phrase cannot be said in a way most people would follow, remove it rather than keep jargon. Inferred from removing "build root" from Child; revisit.
+- **G11.** Use full names, never bare ones that read as vague: `HAZ Child`, `HAZ Core`, `HAZ Content`, `Hugo Modules`. This applies to entry terms and to link text. Anchor ids match the full term: `#haz-core`, not `#core`. That leaves `core`, `content`, and `modules` free as separate glossary terms later. A short name may appear in the text ("Often referred to simply as Child") when it is explained. Inferred from the human's feedback; revisit.
+- **G12.** Terms spin off terms. Defining A usually means B and C need entries so A can "See also" them. Add the new entries in the same change (G4), at most a few at a time, each kept short. Mention what spun off. Inferred from the human; revisit.
+- **G13.** Never overwrite a whole file the human may be editing. Use targeted replacements, re-read right before each edit, and ask the human to save (a "hard save") when unsure. Keep the human's wording; fix only what was asked.
+- Entries are alphabetical, ignoring case. A space sorts before a letter (`Atomic Design` before `Atomics`).
+- Entry shape: `**Term** - Definition. See also: ...` with the `{#id}` on the next line. Block attributes are on for HAZ.com only.
+- The human edits the glossary; the agent infers rule changes from those edits and adds them here.
 
 ## Build it as an engineer
 
