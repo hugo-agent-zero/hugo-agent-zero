@@ -65,21 +65,22 @@ Only **[a]** authorizes execution. For **[b]**–**[e]**, a letter is enough.
 
 Working rules. Revisit after a few entries and again after a few more.
 
-- **G1.** A HAZ-centric term is labeled as HAZ-centric. Never present it as an industry standard. Credit the outside concept it comes from and link to it.
-- **G2.** An outside concept that a HAZ term is based on gets its own glossary entry, with a brief description and an external link. "See also:" points to other glossary entries. External links live in the entry text, not in "See also:".
+- **G1.** An HAZ-centric term is labeled as HAZ-centric. Never present it as an industry standard. Credit the outside concept it comes from and link to it.
+- **G2.** An outside concept that an HAZ term is based on gets its own glossary entry, with a brief description and an external link. "See also:" points to other glossary entries. External links live in the entry text, not in "See also:".
 - **G3.** Entries must be helpful. Each says what the term is, how HAZ uses it, and what to see next. A one-line definition that restates the term does not pass. Do not go deep enough to bog people down.
 - **G4.** Every in-glossary link points to an existing entry. If a new entry links to a term that has none, add that entry in the same change, or do not link. A link the human writes to a missing entry is a signal to add it.
-- **G5.** Acronyms are spelled out where they appear, with the acronym linked to its own entry: `User Interfaces ([UI](#ui))`. Inferred from the human's edits; revisit.
-- **G6.** An acronym entry opens with "Short for <Full Term>." Inferred from the human's edit of UI; revisit.
-- **G7.** A HAZ concept that resembles a familiar one elsewhere (such as the Child and WordPress child themes) says so, and links to it. Inferred from the Child entry; revisit.
+- **G5.** When an acronym is mentioned, write the full term and link it: `User Interface ([UI](#user-interface))`. Do not leave a bare acronym.
+- **G6.** An acronym entry is titled with the full name, then the acronym in parentheses: `**User Interface (UI)**`. Do not title the entry with the acronym alone, and do not open with "Short for". The anchor id follows the spelled-out name: `#user-interface`, not `#ui`.
+- **G7.** An HAZ concept that resembles a familiar one elsewhere (such as the Child and WordPress child themes) says so, and links to it. Inferred from the Child entry; revisit.
 - **G8.** A standard Hugo term is named as a Hugo term and links to the Hugo docs when a definition exists there. The HAZ entry then says how HAZ uses it.
 - **G9.** HAZ is read as letters (H-A-Z), so write "an HAZ", not "a HAZ".
 - **G10.** Mom test. If a phrase cannot be said in a way most people would follow, remove it rather than keep jargon. Inferred from removing "build root" from Child; revisit.
 - **G11.** Use full names, never bare ones that read as vague: `HAZ Child`, `HAZ Core`, `HAZ Content`, `Hugo Modules`. This applies to entry terms and to link text. Anchor ids match the full term: `#haz-core`, not `#core`. That leaves `core`, `content`, and `modules` free as separate glossary terms later. A short name may appear in the text ("Often referred to simply as Child") when it is explained. Inferred from the human's feedback; revisit.
 - **G12.** Terms spin off terms. Defining A usually means B and C need entries so A can "See also" them. Add the new entries in the same change (G4), at most a few at a time, each kept short. Mention what spun off. Inferred from the human; revisit.
 - **G13.** Never overwrite a whole file the human may be editing. Use targeted replacements, re-read right before each edit, and ask the human to save (a "hard save") when unsure. Keep the human's wording; fix only what was asked.
-- Entries are alphabetical, ignoring case. A space sorts before a letter (`Atomic Design` before `Atomics`).
-- Entry shape: `**Term** - Definition. See also: ...` with the `{#id}` on the next line. Block attributes are on for HAZ.com only.
+- **G14.** Link a glossary term the first time it is mentioned in an entry. "See also:" lists only related terms the definition did not already name. Do not repeat an in-sentence link in See also.
+- Entries are alphabetical by the spelled-out name, ignoring case. A space sorts before a letter (`Atomic Design` before `Atomics`). `Don't Repeat Yourself (DRY)` sorts under D, not under DRY.
+- Entry shape: `**Term** - Definition.` then `{#id}` on the next line. See also, when needed, goes after that. Block attributes are on for HAZ.com only.
 - The human edits the glossary; the agent infers rule changes from those edits and adds them here.
 
 ## Build it as an engineer
